@@ -1,4 +1,4 @@
-# maven_main
+# maven_main 2025-02-07
 
 ```diff
 + maven { url "https://gitlab.com/angcyo/maven_main/-/raw/main" }
