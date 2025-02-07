@@ -1,6 +1,9 @@
 # maven_main
 
-
+```diff
++ maven { url "https://gitlab.com/angcyo/maven_main/-/raw/main" }
++ maven { setUrl("https://gitlab.com/angcyo/maven_main/-/raw/main") }
+```
 
 ## Getting started
 
