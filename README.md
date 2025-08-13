@@ -3,6 +3,10 @@
 ```diff
 + maven { url "https://gitlab.com/angcyo/maven_main/-/raw/main" }
 + maven { setUrl("https://gitlab.com/angcyo/maven_main/-/raw/main") }
+
++ maven { url "https://raw.githubusercontent.com/angcyo/master_maven/refs/heads/main" }
++ maven { setUrl("https://raw.githubusercontent.com/angcyo/master_maven/refs/heads/main") }
+
 ```
 
 ## Getting started
